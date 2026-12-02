@@ -59,7 +59,7 @@
         "breadcrumb": {
           "@id": "https://alexandrudan.com/labs.html#breadcrumb"
         },
-        "dateModified": "2026-08-07",
+        "dateModified": "2026-12-02",
         "inLanguage": "en"
       }
     </script>
@@ -133,6 +133,20 @@
               "creator": { "@id": "https://alexandrudan.com/#person" },
               "description": "Game-style interactive web experience combining discovery mechanics and narrative flow."
             }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "ScholarlyArticle",
+              "name": "Shaving a Logarithm in Deterministic Weighted Directed k-Path",
+              "url": "https://alexandrudan.com/research/weighted-k-path-draft-note.pdf",
+              "creator": { "@id": "https://alexandrudan.com/#person" },
+              "dateCreated": "2026-12-01",
+              "encodingFormat": "application/pdf",
+              "creativeWorkStatus": "Draft",
+              "description": "AI-assisted draft research note on deterministic Weighted Directed k-Path: lowers the overhead in Nederlof's bound to 2^(k+O(sqrt(k) log k)), largely via a known 1995 universal-set construction, proves limits of equal-capacity block schemes in a cost model, and studies threaded universal families. Not peer-reviewed."
+            }
           }
         ]
       }
@@ -159,7 +173,7 @@
             "name": "Are the Labs projects live?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Each project links to a live site — Suno Lab, AutoResearch, Particles, and Treasure Hunt are all publicly accessible."
+              "text": "Yes. Suno Lab, AutoResearch, Particles, and Treasure Hunt each link to a live, publicly accessible site; the k-Path research item is a draft research note (PDF)."
             }
           },
           {
@@ -201,6 +215,7 @@
           <a href="#auto-research">AutoResearch</a>
           <a href="#particles-project">Particles</a>
           <a href="#treasure-hunt-project">Treasure Hunt</a>
+          <a href="#k-path-research">Research</a>
           <a class="button button-ghost" href="index.html#top">Main Site</a>
         </nav>
       </div>
@@ -219,6 +234,7 @@
             <li>AutoResearch</li>
             <li>Particles</li>
             <li>Treasure Hunt</li>
+            <li>k-Path Research</li>
           </ul>
         </div>
       </section>
@@ -518,6 +534,42 @@
         </div>
       </section>
 
+      <section class="section reveal" id="k-path-research">
+        <div class="section-head">
+          <p class="eyebrow">Research</p>
+          <h2>Algorithms research: deterministic Weighted k-Path.</h2>
+        </div>
+        <div class="project-showcase">
+          <article class="project-card project-card-hero">
+            <p class="project-kicker">Draft Research Note</p>
+            <h3>Shaving a logarithm in deterministic Weighted Directed k-Path</h3>
+            <p>
+              An AI-assisted research experiment on a long-standing open problem: can the cheapest path through k distinct vertices of a graph be found deterministically in time close to 2<sup>k</sup>? The current best deterministic algorithm, by Jesper Nederlof (FOCS 2025), runs in 2<sup>k+O(&radic;k&middot;log&sup2;k)</sup>; whether the extra term can be removed entirely is open.
+            </p>
+            <div class="project-meta-strip" aria-label="Research note facts">
+              <span class="project-meta-chip">29-page LaTeX note</span>
+              <span class="project-meta-chip">AI-checked proofs</span>
+              <span class="project-meta-chip">Not yet peer-reviewed</span>
+            </div>
+            <ul class="project-highlights">
+              <li>Lowers the overhead from &radic;k&middot;log&sup2;k to &radic;k&middot;log k, with leading constant 1. The first step is essentially a substitution of a known 1995 construction (Naor&ndash;Schulman&ndash;Srinivasan), so the note presents it as an observation.</li>
+              <li>Shows a barrier: in an explicit cost model, equal-capacity block schemes cannot go below about 0.7&middot;&radic;k&middot;log k.</li>
+              <li>Studies &ldquo;threaded universal families&rdquo; and proves that partial-order-based algorithms in this model cannot reach 2<sup>k</sup>.</li>
+              <li>Computer-assisted results (SAT-solver based, not yet independently re-run), e.g. the minimum automaton for k=3, u=12 has exactly 21 inner states.</li>
+            </ul>
+            <div class="project-actions">
+              <a href="research/weighted-k-path-draft-note.pdf" target="_blank" rel="noopener">Read the draft note (PDF)</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <h3>Why it matters</h3>
+            <p>
+              The note is a test of how far AI agents can push frontier theoretical computer science when the main theoretical claims are re-checked by independent AI verifiers that see the proofs, not the conclusions. The verifiers caught and corrected several errors along the way. The main question, whether deterministic O*(2<sup>k</sup>) is possible, remains open. The results are modest, novelty is not confirmed (&ldquo;not found in the literature&rdquo; does not mean &ldquo;new&rdquo;), and the note needs review by a human expert before submission.
+            </p>
+          </article>
+        </div>
+      </section>
+
       <section class="section reveal" id="labs-faq">
         <div class="section-head">
           <p class="eyebrow">FAQ</p>
@@ -530,7 +582,7 @@
           </details>
           <details class="faq-item">
             <summary>Are the Labs projects live?</summary>
-            <p>Yes. Each project links to a live site — Suno Lab, AutoResearch, Particles, and Treasure Hunt are all publicly accessible.</p>
+            <p>Yes. Suno Lab, AutoResearch, Particles, and Treasure Hunt each link to a live, publicly accessible site; the k-Path research item is a draft research note (PDF).</p>
           </details>
           <details class="faq-item">
             <summary>How do the Labs relate to the workshops?</summary>
