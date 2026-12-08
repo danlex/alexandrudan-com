@@ -2341,3 +2341,18 @@ button:focus-visible {
   }
 }
 
+
+/* Bilingual press and talks archive. */
+.coverage-intro { padding-top: clamp(3rem, 8vw, 6rem); }
+.coverage-intro h1 { max-width: 22ch; font-size: clamp(2.15rem, 5vw, 4rem); line-height: 1.05; }
+.coverage-intro > p:not(.eyebrow) { max-width: 68ch; }
+.coverage-date { font-size: 0.94rem; }
+.coverage-nav,
+.coverage-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.65rem 1rem; }
+.coverage-nav { padding-block: 0.5rem; }
+.coverage-nav a,
+.coverage-archive-link { text-decoration: underline; text-underline-offset: 0.2em; }
+.coverage-page article[id],
+.coverage-page section[id] { scroll-margin-top: 6rem; }
+.coverage-page .press-card h3,
+.coverage-links a { overflow-wrap: anywhere; }
