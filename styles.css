@@ -1119,6 +1119,15 @@ p.about-grid,
   color: var(--ink-soft);
 }
 
+.talks-subhead {
+  margin: 36px 0 4px;
+}
+
+.talks-record {
+  gap: 10px;
+  font-size: 0.95rem;
+}
+
 .project-actions {
   margin-top: 14px;
 }
