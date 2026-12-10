@@ -29,21 +29,30 @@
   </url>
   <url>
     <loc>https://alexandrudan.com/executive-ai-strategy/</loc>
-    <lastmod>2026-09-19</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandrudan.com/executive-ai-strategy/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://alexandrudan.com/ro/strategie-ai/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandrudan.com/executive-ai-strategy/" />
   </url>
   <url>
     <loc>https://alexandrudan.com/ai-consultant-romania/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandrudan.com/ai-consultant-romania/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://alexandrudan.com/ro/consultant-ai/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandrudan.com/ai-consultant-romania/" />
   </url>
   <url>
     <loc>https://alexandrudan.com/corporate-ai-training-romania/</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandrudan.com/corporate-ai-training-romania/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://alexandrudan.com/ro/training-ai-companii/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandrudan.com/corporate-ai-training-romania/" />
   </url>
   <url>
     <loc>https://alexandrudan.com/ai-agent-evaluation/</loc>
@@ -179,5 +188,32 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://alexandrudan.com/speaking-workshops.html" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://alexandrudan.com/ro/speaker-ai/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandrudan.com/speaking-workshops.html" />
+  </url>
+  <url>
+    <loc>https://alexandrudan.com/ro/consultant-ai/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandrudan.com/ai-consultant-romania/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://alexandrudan.com/ro/consultant-ai/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandrudan.com/ai-consultant-romania/" />
+  </url>
+  <url>
+    <loc>https://alexandrudan.com/ro/training-ai-companii/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandrudan.com/corporate-ai-training-romania/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://alexandrudan.com/ro/training-ai-companii/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandrudan.com/corporate-ai-training-romania/" />
+  </url>
+  <url>
+    <loc>https://alexandrudan.com/ro/strategie-ai/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandrudan.com/executive-ai-strategy/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://alexandrudan.com/ro/strategie-ai/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandrudan.com/executive-ai-strategy/" />
   </url>
 </urlset>
