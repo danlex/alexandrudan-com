@@ -153,7 +153,7 @@
             "name": "Which EU AI Act obligations already apply?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The AI Act entered into force on 1 August 2024. The bans on prohibited AI practices and the Article 4 AI literacy obligation apply from 2 February 2025, general-purpose AI model obligations from 2 August 2025, and the Article 50 transparency obligations from 2 August 2026. Under the Digital Omnibus on AI adopted in 2026, as publicly reported, obligations for stand-alone high-risk systems (Annex III) move to 2 December 2027 and for high-risk AI in regulated products (Annex I) to 2 August 2028. Confirm the current text on EUR-Lex before relying on these dates."
+              "text": "The bans on prohibited practices and the Article 4 AI literacy duty since 2 February 2025; general-purpose AI model obligations since 2 August 2025; Article 50 transparency obligations since 2 August 2026; and a new ban on AI that generates non-consensual intimate images or child sexual abuse material since 2 December 2026. The Digital Omnibus, Regulation (EU) 2026/1744, in force since 27 July 2026, turned Article 4 into a duty to take measures that support AI literacy and moved stand-alone high-risk obligations to 2 December 2027 and high-risk AI in regulated products to 2 August 2028. Confirm the current text on EUR-Lex before relying on these dates."
             }
           },
           {
@@ -195,6 +195,46 @@
               "@type": "Answer",
               "text": "Da. Alexandru DAN oferă consultanță pentru pregătirea companiilor în vederea EU AI Act: inventarul sistemelor AI, clasificarea pe niveluri de risc, controale de guvernanță, registrul AI, planul de alfabetizare AI cerut de Articolul 4 și documentație pregătită pentru audit. Engagement-urile se desfășoară în română sau engleză."
             }
+          },
+          {
+            "@type": "Question",
+            "name": "What are the fines under the EU AI Act?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Under Article 99 of the Regulation, fines reach up to €35 million or 7% of worldwide annual turnover for prohibited AI practices, up to €15 million or 3% for most other infringements, and up to €7.5 million or 1% for supplying incorrect or misleading information to authorities. For SMEs and start-ups, the lower of the two amounts applies. In Romania, the national law that gives ANCOM and the other authorities the power to sanction was still pending in the latest public reporting, but the obligations themselves already apply."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do we need an AI policy if employees only use ChatGPT or Copilot?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The AI Act does not require a document called an AI policy. But a company whose staff use ChatGPT, Copilot or similar tools is a deployer: it must take measures to support its staff's AI literacy (Article 4) and must not use prohibited practices, and GDPR still applies to the data people paste into these tools. A short AI use policy (approved tools, data that must never be entered, when a person must review the output, who approves new tools) together with training is the simplest way to meet these duties and to show what you did."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does a customer chatbot have to say that it is AI?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In most cases, yes. Since 2 August 2026, Article 50 requires AI systems that interact with people to be designed so that people are told they are dealing with an AI, unless that is obvious from the context. The duty sits with the provider of the chatbot, and a company that builds a chatbot on a third-party model and runs it under its own name can be that provider, so check your role."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does AI Act readiness cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on how many AI systems you use or build and on their risk level. A company that only uses general-purpose tools such as ChatGPT or Copilot typically needs an AI inventory, a use policy and an AI literacy plan. A company that builds AI products, or uses AI in hiring, credit or education, needs risk classification, controls and much more documentation. The first 30-minute conversation establishes which obligations apply and what the work would cover."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do you choose an EU AI Act consultant in Romania?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There is no official register or ranking of AI Act consultants in Romania. Look for someone who understands both the technology and the Regulation, works alongside your legal counsel rather than replacing it, knows the Romanian supervisory setup (ANCOM, ASF, BNR, ANSPDCP), and delivers concrete outputs: an AI inventory, a risk classification, an AI registry and an AI literacy plan. Alexandru DAN teaches the AI Act at ASE Bucharest, builds and evaluates production AI systems as CEO at TVL Tech, and sat on the expert panel of the WITSA Global AI Index 2026."
+            }
           }
         ]
       }
@@ -211,6 +251,18 @@
     </script>
 
     <link rel="stylesheet" href="../styles.css" />
+    <style>
+      .aia-check { display: grid; gap: 10px; margin: 8px 0 18px; border: 0; padding: 0; }
+      .aia-option { display: grid; grid-template-columns: 22px 1fr; gap: 12px; align-items: start; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--white); cursor: pointer; line-height: 1.5; }
+      .aia-option:hover { border-color: var(--red); }
+      .aia-option input { width: 18px; height: 18px; margin-top: 3px; accent-color: var(--red); }
+      .aia-result { border: 1px solid var(--line); border-radius: 16px; background: var(--light-bg); padding: 18px 20px; }
+      .aia-result h3 { margin: 0 0 10px; }
+      .aia-result ul { margin: 0 0 12px; padding-left: 18px; }
+      .aia-result li { margin: 0 0 10px; line-height: 1.55; }
+      .aia-result .button { margin-top: 4px; }
+      .aia-note { font-size: 13.5px; color: var(--ink-soft); margin-top: 10px; }
+    </style>
   </head>
   <body class="inner-page">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -248,6 +300,7 @@
           </p>
           <div class="hero-actions">
             <a class="button button-solid" href="mailto:alex@tvl.tech?subject=EU%20AI%20Act%20Readiness">Book a 30-minute AI Act call</a>
+            <a class="button button-ghost" href="#self-check">Take the self-check</a>
             <a class="button button-ghost" href="#timeline">See the AI Act timeline</a>
           </div>
           <ul class="chip-row" aria-label="AI Act focus areas">
@@ -268,10 +321,57 @@
         <div class="project-showcase">
           <article class="project-card project-card-hero">
             <p>
-              The EU AI Act (Regulation (EU) 2024/1689) applies directly in Romania. Almost every company that uses AI — even only ChatGPT, Copilot, or an AI feature inside a vendor tool — already has two obligations: it must not use prohibited AI practices, and it must ensure a sufficient level of AI literacy among the staff who use AI (Article 4). Companies that build or deploy higher-risk systems carry more duties. Readiness starts with knowing which AI you use, classifying it, and documenting the controls around it.
+              The EU AI Act (Regulation (EU) 2024/1689) applies directly in Romania. Almost every company that uses AI — even only ChatGPT, Copilot, or an AI feature inside a vendor tool — already has two obligations: it must not use prohibited AI practices, and it must take measures to support the AI literacy of the staff who use AI (Article 4, as amended in 2026). Companies that build or deploy higher-risk systems carry more duties. Readiness starts with knowing which AI you use, classifying it, and documenting the controls around it.
             </p>
           </article>
         </div>
+      </section>
+
+      <section class="section reveal" id="self-check">
+        <div class="section-head">
+          <p class="eyebrow">Quick self-check</p>
+          <h2>Which AI Act obligations apply to your company?</h2>
+        </div>
+        <p class="lead">Tick every statement that is true for your company. The result updates below. Nothing you tick is stored or sent anywhere.</p>
+        <form class="aia-check" id="aia-form-en" aria-label="AI Act self-check statements" onsubmit="return false;">
+          <label class="aia-option"><input type="checkbox" value="use" /><span>Our staff use AI tools such as ChatGPT, Copilot or Gemini, or AI features inside software we buy.</span></label>
+          <label class="aia-option"><input type="checkbox" value="prohibited" /><span>We use, or are considering, AI that recognises the emotions of employees or students, scores people's social behaviour, infers traits such as race, political opinions or sexual orientation from biometric data, or generates intimate images of real people without their consent.</span></label>
+          <label class="aia-option"><input type="checkbox" value="chatbot" /><span>We run a chatbot or voice assistant that talks to customers, candidates or the public.</span></label>
+          <label class="aia-option"><input type="checkbox" value="content" /><span>We publish AI-generated images, audio or video that look real, or AI-generated text that informs the public on matters of public interest.</span></label>
+          <label class="aia-option"><input type="checkbox" value="highrisk" /><span>We use AI in hiring or managing employees, in credit decisions about individuals, in life or health insurance pricing, in education or exams, or in access to essential public services.</span></label>
+          <label class="aia-option"><input type="checkbox" value="provider" /><span>We build AI into products or services we sell, or put our name on an AI system.</span></label>
+        </form>
+        <div class="aia-result" id="aia-result-en" aria-live="polite"><p>Tick at least one statement to see which obligations apply.</p></div>
+        <p class="aia-note">A first orientation based on Regulation (EU) 2024/1689 as amended by Regulation (EU) 2026/1744, not legal advice. Check the current text on EUR-Lex and with your legal counsel.</p>
+      <script>
+        (function () {
+          var form = document.getElementById("aia-form-en");
+          var out = document.getElementById("aia-result-en");
+          if (!form || !out) return;
+          var data = {"use": ["AI literacy (Article 4), since 2 February 2025", "Take measures that support the AI literacy of the people who use AI, and keep a record of what you did: a short AI use policy and role-based training."], "prohibited": ["Possible prohibited practice (Article 5)", "Some of these uses are banned outright, most since 2 February 2025 and non-consensual intimate images since 2 December 2026, with fines up to €35 million or 7% of worldwide turnover. Stop and get a legal review before going further."], "chatbot": ["Chatbot transparency (Article 50), since 2 August 2026", "People must be told they are dealing with an AI unless that is obvious. If you built the chatbot and run it under your own name, you may be its provider."], "content": ["Disclosure of AI-generated content (Article 50), since 2 August 2026", "Deepfakes must be disclosed as AI-generated, and so must AI-generated text published to inform the public, unless a person has reviewed it and takes editorial responsibility."], "highrisk": ["Possible high-risk use (Annex III), obligations from 2 December 2027", "These areas are listed as high-risk. Deployers will need human oversight, monitoring, logs and, in some cases, a fundamental rights impact assessment. Start the inventory and risk classification now."], "provider": ["Provider obligations", "Providers carry the heaviest duties: documentation and conformity assessment for high-risk systems, and machine-readable marking of AI-generated content for generative systems (Article 50). Classify each system and document your role."]};
+          var txt = {"empty": "Tick at least one statement to see which obligations apply.", "rtitle": "What applies to you", "first": "A first step in every case: list where AI is used in your company, an AI inventory. That is where the 30-minute conversation starts.", "btn": "Discuss the result"};
+          function el(tag, text, cls) { var e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; }
+          function render() {
+            var picked = Array.prototype.filter.call(form.querySelectorAll("input[type=checkbox]"), function (i) { return i.checked; });
+            out.textContent = "";
+            if (!picked.length) { out.appendChild(el("p", txt.empty)); return; }
+            out.appendChild(el("h3", txt.rtitle));
+            var ul = el("ul");
+            picked.forEach(function (i) {
+              var d = data[i.value]; var li = el("li");
+              li.appendChild(el("strong", d[0])); li.appendChild(document.createTextNode(" — " + d[1]));
+              ul.appendChild(li);
+            });
+            out.appendChild(ul);
+            out.appendChild(el("p", txt.first));
+            var a = el("a", txt.btn, "button button-solid");
+            a.href = "mailto:alex@tvl.tech?subject=AI%20Act%20self-check";
+            out.appendChild(a);
+          }
+          form.addEventListener("change", render);
+          render();
+        })();
+      </script>
       </section>
 
       <section class="section reveal" id="services">
@@ -359,14 +459,24 @@
             <p>Obligations for providers of general-purpose AI models apply, together with the governance and penalties framework.</p>
           </article>
           <article class="card">
+            <p class="project-kicker">27 July 2026</p>
+            <h3>Digital Omnibus in force</h3>
+            <p>Regulation (EU) 2026/1744 amends the AI Act: high-risk deadlines move later, and Article 4 becomes a duty to take measures that support AI literacy, without guaranteeing a specific level for each person.</p>
+          </article>
+          <article class="card">
             <p class="project-kicker">2 August 2026</p>
             <h3>Transparency obligations</h3>
             <p>Article 50 transparency duties apply — for example, telling people they are interacting with an AI system and marking AI-generated content.</p>
           </article>
           <article class="card">
+            <p class="project-kicker">2 December 2026</p>
+            <h3>A new prohibition</h3>
+            <p>AI practices that generate non-consensual intimate images or child sexual abuse material are banned, a prohibition added by the Digital Omnibus.</p>
+          </article>
+          <article class="card">
             <p class="project-kicker">2 December 2027</p>
             <h3>Stand-alone high-risk systems</h3>
-            <p>Under the Digital Omnibus on AI adopted in 2026, obligations for Annex III high-risk systems (for example in HR, credit scoring, or education) move to this date.</p>
+            <p>Under the Digital Omnibus on AI (Regulation (EU) 2026/1744), obligations for Annex III high-risk systems (for example in HR, credit scoring, or education) move to this date.</p>
           </article>
           <article class="card">
             <p class="project-kicker">2 August 2028</p>
@@ -375,7 +485,7 @@
           </article>
         </div>
         <p class="lead">
-          Penalties under the Act reach up to €35 million or 7% of worldwide annual turnover for prohibited practices, and up to €15 million or 3% for most other infringements. Dates reflect the Regulation and the 2026 Digital Omnibus as publicly reported; confirm the current text on <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" target="_blank" rel="noopener">EUR-Lex</a> before relying on them.
+          Penalties under the Act reach up to €35 million or 7% of worldwide annual turnover for prohibited practices, and up to €15 million or 3% for most other infringements; for SMEs and start-ups, the lower of the two amounts applies. Dates reflect Regulation (EU) 2024/1689 as amended by the Digital Omnibus, Regulation (EU) 2026/1744, as summarised in published analyses; confirm the current text on <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" target="_blank" rel="noopener">EUR-Lex</a> before relying on them.
         </p>
       </section>
 
@@ -437,7 +547,7 @@
           </details>
           <details class="faq-item">
             <summary>Which EU AI Act obligations already apply?</summary>
-            <p>The bans on prohibited practices and the Article 4 AI literacy obligation since 2 February 2025; general-purpose AI model obligations since 2 August 2025; Article 50 transparency obligations since 2 August 2026. Under the 2026 Digital Omnibus, as publicly reported, stand-alone high-risk obligations move to 2 December 2027 and high-risk AI in regulated products to 2 August 2028. Confirm the current text on EUR-Lex before relying on these dates.</p>
+            <p>The bans on prohibited practices and the Article 4 AI literacy duty since 2 February 2025; general-purpose AI model obligations since 2 August 2025; Article 50 transparency obligations since 2 August 2026; and a new ban on AI that generates non-consensual intimate images or child sexual abuse material since 2 December 2026. The Digital Omnibus, Regulation (EU) 2026/1744, in force since 27 July 2026, turned Article 4 into a duty to take measures that support AI literacy and moved stand-alone high-risk obligations to 2 December 2027 and high-risk AI in regulated products to 2 August 2028. Confirm the current text on EUR-Lex before relying on these dates.</p>
           </details>
           <details class="faq-item">
             <summary>Who supervises the AI Act in Romania?</summary>
@@ -458,6 +568,26 @@
           <details class="faq-item">
             <summary>Oferiți consultanță AI Act în România?</summary>
             <p>Da. Lucrez cu companii din România și din UE pe pregătirea pentru EU AI Act, în română sau engleză. Detalii pe <a href="../ro/consultanta-ai-act/">pagina în limba română</a>.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What are the fines under the EU AI Act?</summary>
+            <p>Under Article 99 of the Regulation, fines reach up to €35 million or 7% of worldwide annual turnover for prohibited AI practices, up to €15 million or 3% for most other infringements, and up to €7.5 million or 1% for supplying incorrect or misleading information to authorities. For SMEs and start-ups, the lower of the two amounts applies. In Romania, the national law that gives ANCOM and the other authorities the power to sanction was still pending in the latest public reporting, but the obligations themselves already apply.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do we need an AI policy if employees only use ChatGPT or Copilot?</summary>
+            <p>The AI Act does not require a document called an AI policy. But a company whose staff use ChatGPT, Copilot or similar tools is a deployer: it must take measures to support its staff's AI literacy (Article 4) and must not use prohibited practices, and GDPR still applies to the data people paste into these tools. A short AI use policy (approved tools, data that must never be entered, when a person must review the output, who approves new tools) together with training is the simplest way to meet these duties and to show what you did.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Does a customer chatbot have to say that it is AI?</summary>
+            <p>In most cases, yes. Since 2 August 2026, Article 50 requires AI systems that interact with people to be designed so that people are told they are dealing with an AI, unless that is obvious from the context. The duty sits with the provider of the chatbot, and a company that builds a chatbot on a third-party model and runs it under its own name can be that provider, so check your role.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How much does AI Act readiness cost?</summary>
+            <p>It depends on how many AI systems you use or build and on their risk level. A company that only uses general-purpose tools such as ChatGPT or Copilot typically needs an AI inventory, a use policy and an AI literacy plan. A company that builds AI products, or uses AI in hiring, credit or education, needs risk classification, controls and much more documentation. The first 30-minute conversation establishes which obligations apply and what the work would cover.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do you choose an EU AI Act consultant in Romania?</summary>
+            <p>There is no official register or ranking of AI Act consultants in Romania. Look for someone who understands both the technology and the Regulation, works alongside your legal counsel rather than replacing it, knows the Romanian supervisory setup (ANCOM, ASF, BNR, ANSPDCP), and delivers concrete outputs: an AI inventory, a risk classification, an AI registry and an AI literacy plan. Alexandru DAN teaches the AI Act at ASE Bucharest, builds and evaluates production AI systems as CEO at TVL Tech, and sat on the expert panel of the WITSA Global AI Index 2026.</p>
           </details>
         </div>
       </section>

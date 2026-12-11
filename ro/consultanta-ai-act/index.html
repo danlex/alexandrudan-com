@@ -155,7 +155,7 @@
             "name": "Ce obligații din AI Act se aplică deja?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "AI Act a intrat în vigoare la 1 august 2024. Interdicțiile privind practicile AI interzise și obligația de alfabetizare AI din Articolul 4 se aplică din 2 februarie 2025, obligațiile pentru modelele AI de uz general din 2 august 2025, iar obligațiile de transparență din Articolul 50 din 2 august 2026. Potrivit relatărilor publice despre pachetul Digital Omnibus adoptat în 2026, obligațiile pentru sistemele cu risc ridicat din Anexa III se amână la 2 decembrie 2027, iar cele pentru AI cu risc ridicat din produsele reglementate (Anexa I) la 2 august 2028. Verificați textul în vigoare pe EUR-Lex înainte de a vă baza pe aceste date."
+              "text": "Interdicțiile privind practicile AI interzise și obligația de alfabetizare AI din Articolul 4, din 2 februarie 2025; obligațiile pentru modelele AI de uz general, din 2 august 2025; obligațiile de transparență din Articolul 50, din 2 august 2026; și o interdicție nouă pentru AI care generează imagini intime fără consimțământ sau materiale cu abuz sexual asupra copiilor, din 2 decembrie 2026. Digital Omnibus, Regulamentul (UE) 2026/1744, în vigoare din 27 iulie 2026, a transformat Articolul 4 într-o obligație de a lua măsuri care sprijină alfabetizarea AI și a amânat obligațiile pentru sistemele cu risc ridicat din Anexa III la 2 decembrie 2027, iar pe cele pentru AI cu risc ridicat din produsele reglementate la 2 august 2028. Verificați textul în vigoare pe EUR-Lex înainte de a vă baza pe aceste date."
             }
           },
           {
@@ -189,6 +189,46 @@
               "@type": "Answer",
               "text": "Nu. Munca de conformitate este consultativă și se desfășoară prin interviuri, documentație și workshopuri cu echipele voastre, fără acces la sisteme sau la date de autentificare."
             }
+          },
+          {
+            "@type": "Question",
+            "name": "Ce amenzi prevede AI Act?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Potrivit Articolului 99 din Regulament, amenzile ajung până la 35 de milioane de euro sau 7% din cifra de afaceri anuală globală pentru practicile AI interzise, până la 15 milioane de euro sau 3% pentru majoritatea celorlalte încălcări și până la 7,5 milioane de euro sau 1% pentru furnizarea de informații incorecte sau înșelătoare către autorități. Pentru IMM-uri și start-up-uri se aplică suma mai mică dintre cele două. În România, legea națională care dă ANCOM și celorlalte autorități puterea de a sancționa era încă în lucru la data celor mai recente relatări publice, dar obligațiile se aplică deja."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Avem nevoie de o politică AI dacă angajații folosesc doar ChatGPT sau Copilot?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AI Act nu cere un document numit politică AI. Dar o companie ai cărei angajați folosesc ChatGPT, Copilot sau instrumente similare este implementator: trebuie să ia măsuri care să sprijine alfabetizarea AI a angajaților (Articolul 4) și să nu folosească practici interzise, iar GDPR se aplică în continuare datelor introduse în aceste instrumente. O politică scurtă de utilizare a AI (instrumente aprobate, date care nu trebuie introduse niciodată, când un om trebuie să verifice rezultatul, cine aprobă instrumente noi), împreună cu instruirea, este cea mai simplă cale de a respecta aceste obligații și de a arăta ce ați făcut."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Un chatbot pentru clienți trebuie să spună că este AI?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "În cele mai multe cazuri, da. Din 2 august 2026, Articolul 50 cere ca sistemele AI care interacționează cu oameni să fie proiectate astfel încât oamenii să afle că vorbesc cu un AI, cu excepția cazului în care acest lucru este evident din context. Obligația revine furnizorului chatbot-ului, iar o companie care construiește un chatbot pe un model terț și îl folosește sub propriul nume poate fi acel furnizor, așa că verificați-vă rolul."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Cât costă pregătirea pentru AI Act?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Depinde de câte sisteme AI folosiți sau dezvoltați și de nivelul lor de risc. O companie care folosește doar instrumente generale, precum ChatGPT sau Copilot, are de obicei nevoie de un inventar AI, de o politică de utilizare și de un plan de alfabetizare AI. O companie care dezvoltă produse AI sau folosește AI în recrutare, credit sau educație are nevoie de clasificarea riscurilor, de controale și de mult mai multă documentație. Prima discuție, de 30 de minute, stabilește ce obligații se aplică și ce ar acoperi proiectul."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Cum alegi un consultant AI Act în România?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nu există un registru oficial sau un clasament al consultanților AI Act în România. Căutați pe cineva care înțelege atât tehnologia, cât și Regulamentul, lucrează alături de avocatul dumneavoastră în loc să-l înlocuiască, cunoaște structura de supraveghere din România (ANCOM, ASF, BNR, ANSPDCP) și livrează rezultate concrete: un inventar AI, o clasificare a riscurilor, un registru AI și un plan de alfabetizare AI. Alexandru DAN predă AI Act la ASE București, construiește și evaluează sisteme AI în producție ca CEO la TVL Tech și a făcut parte din panelul de experți al WITSA Global AI Index 2026."
+            }
           }
         ]
       }
@@ -205,6 +245,18 @@
     </script>
 
     <link rel="stylesheet" href="../../styles.css" />
+    <style>
+      .aia-check { display: grid; gap: 10px; margin: 8px 0 18px; border: 0; padding: 0; }
+      .aia-option { display: grid; grid-template-columns: 22px 1fr; gap: 12px; align-items: start; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--white); cursor: pointer; line-height: 1.5; }
+      .aia-option:hover { border-color: var(--red); }
+      .aia-option input { width: 18px; height: 18px; margin-top: 3px; accent-color: var(--red); }
+      .aia-result { border: 1px solid var(--line); border-radius: 16px; background: var(--light-bg); padding: 18px 20px; }
+      .aia-result h3 { margin: 0 0 10px; }
+      .aia-result ul { margin: 0 0 12px; padding-left: 18px; }
+      .aia-result li { margin: 0 0 10px; line-height: 1.55; }
+      .aia-result .button { margin-top: 4px; }
+      .aia-note { font-size: 13.5px; color: var(--ink-soft); margin-top: 10px; }
+    </style>
   </head>
   <body class="inner-page">
     <a class="skip-link" href="#main">Sari la conținut</a>
@@ -241,6 +293,7 @@
           </p>
           <div class="hero-actions">
             <a class="button button-solid" href="mailto:alex@tvl.tech?subject=Pregatire%20AI%20Act">Programează o discuție de 30 de minute</a>
+            <a class="button button-ghost" href="#auto-evaluare">Fă auto-evaluarea</a>
             <a class="button button-ghost" href="#calendar">Vezi calendarul AI Act</a>
           </div>
           <ul class="chip-row" aria-label="Domenii AI Act">
@@ -261,10 +314,57 @@
         <div class="project-showcase">
           <article class="project-card project-card-hero">
             <p>
-              AI Act (Regulamentul (UE) 2024/1689) se aplică direct în România. Aproape orice companie care folosește AI — chiar și doar ChatGPT, Copilot sau o funcție AI dintr-un software cumpărat — are deja două obligații: să nu folosească practici AI interzise și să asigure un nivel suficient de alfabetizare AI pentru angajații care lucrează cu AI (Articolul 4). Companiile care dezvoltă sau folosesc sisteme cu risc mai mare au obligații suplimentare. Pregătirea începe cu a ști ce AI folosiți, a-l clasifica și a documenta controalele din jurul lui.
+              AI Act (Regulamentul (UE) 2024/1689) se aplică direct în România. Aproape orice companie care folosește AI — chiar și doar ChatGPT, Copilot sau o funcție AI dintr-un software cumpărat — are deja două obligații: să nu folosească practici AI interzise și să ia măsuri care să sprijine alfabetizarea AI a angajaților care lucrează cu AI (Articolul 4, modificat în 2026). Companiile care dezvoltă sau folosesc sisteme cu risc mai mare au obligații suplimentare. Pregătirea începe cu a ști ce AI folosiți, a-l clasifica și a documenta controalele din jurul lui.
             </p>
           </article>
         </div>
+      </section>
+
+      <section class="section reveal" id="auto-evaluare">
+        <div class="section-head">
+          <p class="eyebrow">Auto-evaluare rapidă</p>
+          <h2>Ce obligații din AI Act se aplică firmei dumneavoastră?</h2>
+        </div>
+        <p class="lead">Bifați fiecare afirmație valabilă pentru compania dumneavoastră. Rezultatul apare mai jos. Nimic din ce bifați nu este salvat sau trimis.</p>
+        <form class="aia-check" id="aia-form-ro" aria-label="Afirmații pentru auto-evaluarea AI Act" onsubmit="return false;">
+          <label class="aia-option"><input type="checkbox" value="use" /><span>Angajații folosesc instrumente AI precum ChatGPT, Copilot sau Gemini, ori funcții AI din software-ul pe care îl cumpărăm.</span></label>
+          <label class="aia-option"><input type="checkbox" value="prohibited" /><span>Folosim sau luăm în calcul AI care recunoaște emoțiile angajaților sau ale elevilor, punctează comportamentul social al oamenilor, deduce din date biometrice trăsături precum rasa, opiniile politice sau orientarea sexuală, ori generează imagini intime cu persoane reale fără consimțământul lor.</span></label>
+          <label class="aia-option"><input type="checkbox" value="chatbot" /><span>Avem un chatbot sau un asistent vocal care vorbește cu clienți, candidați sau publicul.</span></label>
+          <label class="aia-option"><input type="checkbox" value="content" /><span>Publicăm imagini, audio sau video generate de AI care par reale, ori texte generate de AI care informează publicul despre subiecte de interes public.</span></label>
+          <label class="aia-option"><input type="checkbox" value="highrisk" /><span>Folosim AI în recrutare sau în gestionarea angajaților, în decizii de credit pentru persoane fizice, în stabilirea prețului asigurărilor de viață sau de sănătate, în educație sau examene, ori în accesul la servicii publice esențiale.</span></label>
+          <label class="aia-option"><input type="checkbox" value="provider" /><span>Integrăm AI în produse sau servicii pe care le vindem, ori punem numele companiei pe un sistem AI.</span></label>
+        </form>
+        <div class="aia-result" id="aia-result-ro" aria-live="polite"><p>Bifați cel puțin o afirmație ca să vedeți ce obligații se aplică.</p></div>
+        <p class="aia-note">O primă orientare, pe baza Regulamentului (UE) 2024/1689 modificat prin Regulamentul (UE) 2026/1744, nu consultanță juridică. Verificați textul în vigoare pe EUR-Lex și cu avocatul dumneavoastră.</p>
+      <script>
+        (function () {
+          var form = document.getElementById("aia-form-ro");
+          var out = document.getElementById("aia-result-ro");
+          if (!form || !out) return;
+          var data = {"use": ["Alfabetizare AI (Articolul 4), din 2 februarie 2025", "Luați măsuri care sprijină alfabetizarea AI a celor care folosesc AI și păstrați evidența a ceea ce ați făcut: o politică scurtă de utilizare a AI și instruire pe roluri."], "prohibited": ["Posibilă practică interzisă (Articolul 5)", "Unele dintre aceste utilizări sunt interzise complet, majoritatea din 2 februarie 2025, iar imaginile intime fără consimțământ din 2 decembrie 2026, cu amenzi de până la 35 de milioane de euro sau 7% din cifra de afaceri globală. Opriți-vă și cereți o analiză juridică înainte de a merge mai departe."], "chatbot": ["Transparența chatbot-urilor (Articolul 50), din 2 august 2026", "Oamenii trebuie să afle că vorbesc cu un AI, cu excepția cazului în care este evident. Dacă ați construit chatbot-ul și îl folosiți sub numele companiei, puteți fi furnizorul lui."], "content": ["Dezvăluirea conținutului generat de AI (Articolul 50), din 2 august 2026", "Deepfake-urile trebuie marcate ca generate de AI, la fel și textele generate de AI publicate pentru informarea publicului, cu excepția cazului în care un om le-a verificat și își asumă responsabilitatea editorială."], "highrisk": ["Posibilă utilizare cu risc ridicat (Anexa III), obligații din 2 decembrie 2027", "Aceste domenii sunt listate ca fiind cu risc ridicat. Implementatorii vor avea nevoie de supraveghere umană, monitorizare, jurnale și, în unele cazuri, de o evaluare a impactului asupra drepturilor fundamentale. Începeți acum inventarul și clasificarea riscurilor."], "provider": ["Obligațiile furnizorului", "Furnizorii au cele mai multe obligații: documentație și evaluarea conformității pentru sistemele cu risc ridicat și marcarea în format citibil automat a conținutului generat de AI, pentru sistemele generative (Articolul 50). Clasificați fiecare sistem și documentați-vă rolul."]};
+          var txt = {"empty": "Bifați cel puțin o afirmație ca să vedeți ce obligații se aplică.", "rtitle": "Ce se aplică în cazul dumneavoastră", "first": "Un prim pas în orice situație: lista locurilor în care folosiți AI în companie, adică un inventar AI. De aici pornește discuția de 30 de minute.", "btn": "Discutăm rezultatul"};
+          function el(tag, text, cls) { var e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; }
+          function render() {
+            var picked = Array.prototype.filter.call(form.querySelectorAll("input[type=checkbox]"), function (i) { return i.checked; });
+            out.textContent = "";
+            if (!picked.length) { out.appendChild(el("p", txt.empty)); return; }
+            out.appendChild(el("h3", txt.rtitle));
+            var ul = el("ul");
+            picked.forEach(function (i) {
+              var d = data[i.value]; var li = el("li");
+              li.appendChild(el("strong", d[0])); li.appendChild(document.createTextNode(" — " + d[1]));
+              ul.appendChild(li);
+            });
+            out.appendChild(ul);
+            out.appendChild(el("p", txt.first));
+            var a = el("a", txt.btn, "button button-solid");
+            a.href = "mailto:alex@tvl.tech?subject=Auto-evaluare%20AI%20Act";
+            out.appendChild(a);
+          }
+          form.addEventListener("change", render);
+          render();
+        })();
+      </script>
       </section>
 
       <section class="section reveal" id="servicii">
@@ -352,14 +452,24 @@
             <p>Se aplică obligațiile pentru furnizorii de modele AI de uz general, împreună cu cadrul de guvernanță și sancțiuni.</p>
           </article>
           <article class="card">
+            <p class="project-kicker">27 iulie 2026</p>
+            <h3>Intră în vigoare Digital Omnibus</h3>
+            <p>Regulamentul (UE) 2026/1744 modifică AI Act: termenele pentru risc ridicat se amână, iar Articolul 4 devine o obligație de a lua măsuri care sprijină alfabetizarea AI, fără garantarea unui anumit nivel pentru fiecare persoană.</p>
+          </article>
+          <article class="card">
             <p class="project-kicker">2 august 2026</p>
             <h3>Obligații de transparență</h3>
             <p>Se aplică obligațiile din Articolul 50 — de exemplu, informarea oamenilor că interacționează cu un sistem AI și marcarea conținutului generat de AI.</p>
           </article>
           <article class="card">
+            <p class="project-kicker">2 decembrie 2026</p>
+            <h3>O interdicție nouă</h3>
+            <p>Devin interzise practicile AI care generează imagini intime fără consimțământ sau materiale cu abuz sexual asupra copiilor, interdicție adăugată prin Digital Omnibus.</p>
+          </article>
+          <article class="card">
             <p class="project-kicker">2 decembrie 2027</p>
             <h3>Sisteme cu risc ridicat (Anexa III)</h3>
-            <p>Prin pachetul Digital Omnibus adoptat în 2026, obligațiile pentru sistemele cu risc ridicat din Anexa III (de exemplu în HR, scoring de credit sau educație) se amână la această dată.</p>
+            <p>Prin Digital Omnibus (Regulamentul (UE) 2026/1744), obligațiile pentru sistemele cu risc ridicat din Anexa III (de exemplu în HR, scoring de credit sau educație) se amână la această dată.</p>
           </article>
           <article class="card">
             <p class="project-kicker">2 august 2028</p>
@@ -368,7 +478,7 @@
           </article>
         </div>
         <p class="lead">
-          Amenzile prevăzute de Regulament ajung până la 35 de milioane de euro sau 7% din cifra de afaceri anuală globală pentru practicile interzise și până la 15 milioane de euro sau 3% pentru majoritatea celorlalte încălcări. Datele reflectă Regulamentul și pachetul Digital Omnibus din 2026, așa cum au fost relatate public; verificați textul în vigoare pe <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj?locale=ro" target="_blank" rel="noopener">EUR-Lex</a> înainte de a vă baza pe ele.
+          Amenzile prevăzute de Regulament ajung până la 35 de milioane de euro sau 7% din cifra de afaceri anuală globală pentru practicile interzise și până la 15 milioane de euro sau 3% pentru majoritatea celorlalte încălcări; pentru IMM-uri și start-up-uri se aplică suma mai mică dintre cele două. Datele reflectă Regulamentul (UE) 2024/1689, modificat prin Digital Omnibus, Regulamentul (UE) 2026/1744, așa cum este rezumat în analizele publicate; verificați textul în vigoare pe <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj?locale=ro" target="_blank" rel="noopener">EUR-Lex</a> înainte de a vă baza pe ele.
         </p>
       </section>
 
@@ -430,7 +540,7 @@
           </details>
           <details class="faq-item">
             <summary>Ce obligații din AI Act se aplică deja?</summary>
-            <p>Interdicțiile privind practicile AI interzise și obligația de alfabetizare AI din Articolul 4, din 2 februarie 2025; obligațiile pentru modelele AI de uz general, din 2 august 2025; obligațiile de transparență din Articolul 50, din 2 august 2026. Potrivit relatărilor publice despre Digital Omnibus din 2026, obligațiile pentru sistemele cu risc ridicat din Anexa III se amână la 2 decembrie 2027, iar cele pentru produsele reglementate la 2 august 2028. Verificați textul în vigoare pe EUR-Lex.</p>
+            <p>Interdicțiile privind practicile AI interzise și obligația de alfabetizare AI din Articolul 4, din 2 februarie 2025; obligațiile pentru modelele AI de uz general, din 2 august 2025; obligațiile de transparență din Articolul 50, din 2 august 2026; și o interdicție nouă pentru AI care generează imagini intime fără consimțământ sau materiale cu abuz sexual asupra copiilor, din 2 decembrie 2026. Digital Omnibus, Regulamentul (UE) 2026/1744, în vigoare din 27 iulie 2026, a transformat Articolul 4 într-o obligație de a lua măsuri care sprijină alfabetizarea AI și a amânat obligațiile pentru sistemele cu risc ridicat din Anexa III la 2 decembrie 2027, iar pe cele pentru AI cu risc ridicat din produsele reglementate la 2 august 2028. Verificați textul în vigoare pe EUR-Lex înainte de a vă baza pe aceste date.</p>
           </details>
           <details class="faq-item">
             <summary>Cine supraveghează aplicarea AI Act în România?</summary>
@@ -447,6 +557,26 @@
           <details class="faq-item">
             <summary>Aveți nevoie de acces la sistemele noastre?</summary>
             <p>Nu. Munca este consultativă și se desfășoară prin interviuri, documentație și workshopuri, fără acces la sisteme sau la date de autentificare.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Ce amenzi prevede AI Act?</summary>
+            <p>Potrivit Articolului 99 din Regulament, amenzile ajung până la 35 de milioane de euro sau 7% din cifra de afaceri anuală globală pentru practicile AI interzise, până la 15 milioane de euro sau 3% pentru majoritatea celorlalte încălcări și până la 7,5 milioane de euro sau 1% pentru furnizarea de informații incorecte sau înșelătoare către autorități. Pentru IMM-uri și start-up-uri se aplică suma mai mică dintre cele două. În România, legea națională care dă ANCOM și celorlalte autorități puterea de a sancționa era încă în lucru la data celor mai recente relatări publice, dar obligațiile se aplică deja.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Avem nevoie de o politică AI dacă angajații folosesc doar ChatGPT sau Copilot?</summary>
+            <p>AI Act nu cere un document numit politică AI. Dar o companie ai cărei angajați folosesc ChatGPT, Copilot sau instrumente similare este implementator: trebuie să ia măsuri care să sprijine alfabetizarea AI a angajaților (Articolul 4) și să nu folosească practici interzise, iar GDPR se aplică în continuare datelor introduse în aceste instrumente. O politică scurtă de utilizare a AI (instrumente aprobate, date care nu trebuie introduse niciodată, când un om trebuie să verifice rezultatul, cine aprobă instrumente noi), împreună cu instruirea, este cea mai simplă cale de a respecta aceste obligații și de a arăta ce ați făcut.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Un chatbot pentru clienți trebuie să spună că este AI?</summary>
+            <p>În cele mai multe cazuri, da. Din 2 august 2026, Articolul 50 cere ca sistemele AI care interacționează cu oameni să fie proiectate astfel încât oamenii să afle că vorbesc cu un AI, cu excepția cazului în care acest lucru este evident din context. Obligația revine furnizorului chatbot-ului, iar o companie care construiește un chatbot pe un model terț și îl folosește sub propriul nume poate fi acel furnizor, așa că verificați-vă rolul.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Cât costă pregătirea pentru AI Act?</summary>
+            <p>Depinde de câte sisteme AI folosiți sau dezvoltați și de nivelul lor de risc. O companie care folosește doar instrumente generale, precum ChatGPT sau Copilot, are de obicei nevoie de un inventar AI, de o politică de utilizare și de un plan de alfabetizare AI. O companie care dezvoltă produse AI sau folosește AI în recrutare, credit sau educație are nevoie de clasificarea riscurilor, de controale și de mult mai multă documentație. Prima discuție, de 30 de minute, stabilește ce obligații se aplică și ce ar acoperi proiectul.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Cum alegi un consultant AI Act în România?</summary>
+            <p>Nu există un registru oficial sau un clasament al consultanților AI Act în România. Căutați pe cineva care înțelege atât tehnologia, cât și Regulamentul, lucrează alături de avocatul dumneavoastră în loc să-l înlocuiască, cunoaște structura de supraveghere din România (ANCOM, ASF, BNR, ANSPDCP) și livrează rezultate concrete: un inventar AI, o clasificare a riscurilor, un registru AI și un plan de alfabetizare AI. Alexandru DAN predă AI Act la ASE București, construiește și evaluează sisteme AI în producție ca CEO la TVL Tech și a făcut parte din panelul de experți al WITSA Global AI Index 2026.</p>
           </details>
         </div>
       </section>
