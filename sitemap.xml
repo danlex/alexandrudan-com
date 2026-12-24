@@ -104,8 +104,12 @@
     </image:image>
   </url>
   <url>
+    <loc>https://alexandrudan.com/labs/tvl-orchestra/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
     <loc>https://alexandrudan.com/labs.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
