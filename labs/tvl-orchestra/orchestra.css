@@ -41,3 +41,9 @@ figure img{border-radius:12px}
 .piece span{display:block;margin:7px 0}
 @media(max-width:640px){nav a:nth-child(3){display:none}.chapters{display:block}.wrap{padding:42px 0}.hero{background-position:55% center;min-height:440px}.hero p{max-width:300px}body{font-size:16px}.label{font-size:10px}.hero div{padding:32px 0}#screen span{bottom:9%;font-size:13px;padding:9px 16px}footer{font-size:12px}button{font-size:13px}.roll img{min-height:72px}}
 .watch-link{display:inline-block;margin:12px 0 0 12px;color:#fff4df;font-weight:700;font-size:15px;text-shadow:0 1px 5px #000}
+
+.program{list-style:decimal-leading-zero;padding-left:2.1em;margin:28px 0 0}
+.program li::marker{font-variant-numeric:tabular-nums;color:#aabdc6}
+.program .piece{padding:22px 0 22px 12px}
+.program .piece strong{line-height:1.28}
+@media(max-width:640px){.program .piece strong{font-size:22px}.hero .watch-link{margin-left:0;margin-right:16px}.hero .button{display:block;width:fit-content}}
