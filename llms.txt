@@ -51,7 +51,8 @@ Note: This Alexandru DAN is the AI systems architect and TVL Tech CEO. He is a d
 - [Notes](https://alexandrudan.com/notes/): field notes on production AI — including [What is MCP?](https://alexandrudan.com/notes/what-is-mcp.html) (the Model Context Protocol explained: host, client, server; connection versus authorization; when to use it), AI agents, LLM evaluation, judge models, regression testing, conversational AI testing, and data spaces
 - [TVL Orchestra on YouTube](https://www.youtube.com/playlist?list=PLT6llqqTCL6k): Public four-piano playlist by TVL Academy with Beethoven, Bach after Vivaldi, Liszt and Fumagalli.
 - [TVL Orchestra](https://alexandrudan.com/labs/tvl-orchestra/): Four virtual pianos, separate audio examples, score transcription, AI-assisted rehearsal and films of Fumagalli, Liszt, Bach and Beethoven.
-- [Labs](https://alexandrudan.com/labs.html): experimental projects (TVL Orchestra, Suno Lab, AutoResearch, Particles, Treasure Hunt)
+- [Qwen CPU Lab](https://alexandrudan.com/labs/qwen-cpu/): CPU-only inference on Apple M4, four concurrent replies, 16 Python prompts, timing comparisons and downloadable measurements.
+- [Labs](https://alexandrudan.com/labs.html): experimental projects (Qwen CPU Lab, TVL Orchestra, Suno Lab, AutoResearch, Particles, Treasure Hunt)
 
 ## Authoritative profiles
 

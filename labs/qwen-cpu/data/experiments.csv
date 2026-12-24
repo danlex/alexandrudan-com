@@ -1,0 +1,84 @@
+family,experiment,decision,generation,overall,evidence
+Shared · 16,One answer at a time → fixed groups of four,Keep,22.98 → 31.44,9.69 → 13.05,"Original 10.5 GiB paired test. Identical replies. 987 → 343 passes, 11.38 seconds saved generating. Median per reply fell from 24.19 to 8.88."
+Shared · 16,Attention projections · first comparison,Mixed,23.10 → 25.02,9.82 → 10.21,Both orders improved. The separate rested controls were 27.19 → 26.83.
+Shared · 16,Attention projections · repeat,Mixed,26.98 → 27.22,11.35 → 10.79,−5.7% and +7.9% in opposite orders. No adoption.
+Shared · 16,Four-way vocabulary scoring · first comparison,Keep,28.41 → 29.73,11.84 → 12.34,Both generation pairs improved. A later repeat also won both orders. The two studies had different CPU conditions.
+Shared · 16,Attention on vocabulary scoring,Hold,28.84 → 28.61,11.81 → 11.03,"11.9% fewer instructions on full passes. Slower overall, with opposite signs in the two generation pairs."
+Shared · 16,Group Up and Gate for three or four streams · first test,Mixed,15.60 → 19.26,7.01 → 7.73,+2.36% and +49.96%. Performance-core placement changed sharply. A prior attempt stopped for pressure. See the later repeat.
+Shared · 16,Expert arithmetic in isolation,Lab only,—,—,"Two-input groups cost 4–11% more time. Groups of three and four were faster, but only 21.47% of selections qualified. Whole-queue results take priority."
+Shared · 16,Four-way vocabulary scoring · restored,Keep,34.79 → 36.20,14.07 → 14.34,"Frozen reference. Both orders positive, one pair had 12.37% frequency drift. Generation by order +0.72% / +7.28%."
+Shared · 16,Group Up and Gate · rebuilt control,Hold,33.13 → 33.03,13.08 → 12.92,Grouping changed the CPU library. The earlier large gain did not repeat. Generation by order -1.15% / +0.51%.
+Shared · 16,Two readers per stream with grouped experts,Retest,33.03 → 33.70,12.92 → 13.21,Won both orders with stable recorded hardware. This comparison includes grouped experts in both arms. Generation by order +2.29% / +1.82%.
+Shared · 16,Announce routed experts earlier,Hold,33.70 → 33.70,13.21 → 13.13,The router already knows the real expert IDs. Saving generation time rounded to 2 ms per queue. Generation by order +2.34% / -2.09%.
+Shared · 16,Protect generation hits in the cache,Hold,33.70 → 33.43,13.13 → 13.00,Both orders lost. Requested decode data rose from 13.06 to 13.41 GB. Generation by order -0.31% / -1.24%.
+Shared · 16,Overlap prompt reads on the stack,Mixed,33.43 → 33.08,13.00 → 13.47,"Overall improved 3.64%, generation fell 1.07%. This included E and P. Generation by order -0.23% / -1.81%."
+Shared · 16,Mix whole prompts into generation passes,Latency,33.08 → 15.18,13.47 → 13.04,"Longest gap fell from 13.95 to 5.88 s. Mixed pass time counts as generation, so use queue speed for this comparison. Generation by order -56.87% / -51.40%."
+Shared · 16,Overlap prompt reads alone,Hold,30.91 → 28.48,12.05 → 11.69,"Same change tested without grouping, earlier requests or cache priority. Generation fell in both orders. Generation by order -14.03% / -1.73%."
+Shared · 16,Two readers on frozen scorer · r01,Stopped,34.06 → 34.36,13.01 → 13.79,4A stopped under memory pressure. First completed pair only. 3B at 28.41 has no reverse control.
+Shared · 16,Two readers on frozen scorer · r02,Mixed,31.31 → 32.68,12.29 → 12.75,Full pair changes +10.50% and −2.27%. P-core means spanned 2.37–2.87 GHz.
+Shared · 16,Two readers on frozen scorer · r03,Retest,35.55 → 36.96,14.17 → 14.60,"Cooled. Both pairs improved, +4.02% and +3.94%. On 484 of 554 similar hardware passes the diagnostic was +0.68%."
+Simulation,100 graph and cache designs,Model only,14.36 selected,13.19 selected,"The independence constraint selected four separate graphs. Modeled 74.90 s, observed 87.30 s mean. "
+Independent · 16,Shared → four independent CPU graphs,Latency,22.40 → 15.10,9.29 → 11.32,Worst gap 27.02 → 0.22 s. Queue speed reversed by order. Generation counts the union of active decoding time. Prompt work overlaps it.
+Independent · 16,One → two readers per graph,Keep,14.31 → 16.07,11.32 → 13.06,Less waiting in both pairs. This is the independent branch only.
+Independent · 16,One / two / three readers per graph,Keep,15.70 / 16.15 / 16.00,12.30 / 13.23 / 13.01,Two readers finished in 74.65 s. Three took 75.93 s. Two readers became the reference for the independent graphs.
+Independent · 16,Two → four readers · initial and repeat,Mixed,Change +12.59% / −9.23%,—,"Across eight runs, four readers saved just 0.47 s per queue. The sign reversed on repetition."
+Independent · 16,Share expert work without waiting,Mixed,3 of 3 wins,3 of 3 wins,Only 0.035% of generation projections came from peers. CPU placement varied. The arithmetic alone cannot explain the difference.
+Independent · 16,Announce both projections earlier,Hold,13.16 → 12.52,11.15 → 10.36,Peer reuse rose to 0.179%. The queue took longer in both pairs.
+Independent · 16,Offer the second projection earlier,Mixed,14.39 → 11.47,11.86 → 9.77,Opposite signs by order. −38.14% / +2.06%. The wider study included pressure stops.
+Independent · 16,Share vocabulary scoring,Mixed,8.32 → 9.84,7.50 → 8.45,Opposite signs by order. −44.39% / +152.89%. The wider study included pressure stops.
+Independent · 16,"Prepare weights, 128 MiB",Mixed,10.52 → 12.38,9.02 → 10.80,Opposite signs by order. −16.93% / +50.68%. The wider study included pressure stops.
+Independent · 16,"Prepare weights, 256 MiB",Mixed,10.52 → 8.85,9.02 → 7.98,Opposite signs by order. −53.52% / +46.43%. The wider study included pressure stops.
+Independent · 16,"Prepare weights, 512 MiB",Mixed,10.52 → 11.36,9.02 → 10.10,Opposite signs by order. −27.94% / +46.23%. The wider study included pressure stops.
+Independent · 16,Generation priority at 11 GiB,Mixed,11.35 → 11.66,9.31 → 9.41,Requested 30.35% fewer decode bytes. Opposite speed effects by order. Same 11 GiB control. Half the slots were file-backed.
+Independent · 16,Larger cache at 11.5 GiB,Hold,11.35 → 10.29,9.31 → 8.50,17.05 GB requested in generation. Same 11 GiB control. Half the slots were file-backed.
+Independent · 16,Larger cache and generation priority,Hold,11.35 → 10.57,9.31 → 8.64,12.16 GB requested in generation. Same 11 GiB control. Half the slots were file-backed.
+Independent · 16,"Larger cache, priority and split reads",Hold,11.35 → 8.43,9.31 → 7.22,12.23 GB requested in generation. Same 11 GiB control. Half the slots were file-backed.
+Independent · 16,Larger kernels and CPU prefetch hints,Lab only,—,—,"Larger calls saved 2.5% at layer level, modeled +0.64% for the queue. Four-row and one-line hints lost in isolation."
+Independent · 16,Lab 2.0 ready-reader candidate,Stopped,—,—,Five ideas screened. A numerical check passed. Preflight failed 67 times in the first attempt. Later calibration runs cannot measure the candidate.
+Independent · 16,Calibration · four unchanged controls,Lab only,17.47,13.92,Same engine in all four runs. 15.20 to 19.30 t/s without a code change. The direct 16.78 run is separate.
+Simulation,Two SSDs · simultaneous dispatch,Model only,15.10 → 14.47,11.32 → 11.75,Modeled 3.21 seconds saved overall. One physical drive was available.
+Simulation,Two SSDs · first-token handoff,Model only,15.10 → 15.34,11.32 → 11.70,"Start using both drives when the first token appears. Modeled 2.82 s saved, assuming equal speeds and no extra overhead."
+Python · 100,10.5 GiB → 11 GiB fresh → retained,Keep,28.12 / 31.46 / 32.93,11.49 / 12.54 / 13.34,"On fixed groups, retaining the larger cache saved 27.30 s over a fresh one. Overall rates use 5,726 visible tokens."
+Python · 100,Fixed groups → continuous FIFO refill,Mixed,33.05 → 36.59 / 32.08,13.27 → 14.38 / 12.38,"Same 100 questions. Two continuous runs pooled at 34.19 and 13.31. Faster once, slower once. Retain the requested scheduling policy."
+Python · 100,Eight prompt workers,Hold,26.36,12.88,Four generation workers stayed fixed. 444.46 s for the full queue. The earlier 13.22 figure was a partial overall rate.
+Python · 100,Mix 16-token prompt chunks,Latency,—,8.46,Worst gap 1.45 s. Response tokens changed and the queue took 674.91 s.
+Python · 100,Process cache hits first in mixed passes,Hold,—,8.46 → 7.18,Beneficial short probes reversed at 100 questions.
+Python · 100,Shrink protected fraction to 65%,Hold,—,8.46 → 7.06,"49.25 GB fewer requests, but 134.03 s longer."
+Python · 100,"Prompt waves with prefix reuse, four / eight workers",Hold,23.71 / 21.30,10.92 / 11.60,Eight workers took 493.69 s. 99 of 100 outputs matched.
+Earlier tests,Two copies of Qwen,Hold,—,—,Two separate processes took 35.02 s together versus 30.77 s in sequence. Higher cache settings stopped for pressure.
+Earlier tests,Two questions in a single model,Keep,27.31,—,"Python and Romanian, 256 tokens each. Independent histories shared one 11 GiB cache."
+Earlier tests,Two tracks for one answer,Mixed,18.23 → 18.35,—,"On fresh Python, neither of two proposals matched. On a code edit, 58 of 60 matched and speed rose 19.77 → 22.73."
+Earlier tests,Four alternative next tokens,Hold,Change −48.9%,—,Lost on every timed prompt in both orders. Secondary choices rarely won.
+Earlier tests,Draft depth on one stream,Mixed,23.38 → 38.66,—,"CSV at depth 64. On an edit, depth 8 reached 24.05 but depth 64 fell to 12.76."
+Earlier tests,Two speculative streams,Mixed,18.86 → 17.47,—,Eight guesses each on Python and Romanian. Edit and CSV improved 24.23 → 27.44.
+Earlier tests,Eight guesses on each of four streams,Hold,14.92 → 14.08,—,Mixed questions lost. Four repetitive CSVs reached 41.51. This is a different workload.
+Earlier tests,Python-only semaphore and cache,Keep,33.05 → 36.02,—,"Short 97-token tasks, 9.5 GiB. Plain semaphore with 10.5 GiB reached 36.79. Eight guesses at 9.5 GiB managed 32.09."
+Earlier tests,Semaphore wakeups instead of polling,Keep,Change +0.2% to +4.0%,—,Used 4.0–7.3% less process CPU time in the recorded comparisons. Already enabled.
+Earlier tests,Asynchronous expert output,Mixed,16.57 → 17.26,—,Four mixed prompts. Faster than staged processing in both orders. Ranges overlapped with the original.
+Earlier tests,Worker count and router bias,Hold,15.87 → 19.68,—,"Two to six workers on a different batch. Router bias changed the generated answers, disqualifying it on the frozen workload."
+Earlier tests,ADEPT-style topic list before fast prompt probe,Retest,22.38 → 22.33,—,Single-answer study. Mean first token improved from 3.214 s to 3.059 s in eight paired wins. Test only as a prompt change.
+Earlier tests,Forest predictor for decoding,Hold,21.99 → 20.22,—,Decode reads rose from 2.62 to 8.21 GB in the on-demand comparison.
+Earlier tests,More RAM for a 12 GiB expert cache,Hold,—,—,84.9% fewer misses on longer tests did not make this the preferred setting across both questions.
+Earlier tests,Domain-specific cache ranking,Mixed,17.43 → 17.88,—,In the profiled series misses fell 4.37%. Repeated or related prompts can reuse more than unrelated questions.
+Earlier tests,Adaptive horizon and retention,Mixed,Change +0.26% median,—,Four of eight paired wins. The main benefit was lower traffic.
+Earlier tests,Timed read admission,Mixed,Change −0.49% / +1.28%,—,Profiled and plain results disagreed. Automatic rollback in all eight launches.
+Scheduling · 10,1 · Split into pairs,Mixed,17.40 → 15.24 (−12.4%),—,"Second workload, CSV or edit and CSV, 32.22 → 25.94 (−19.5%). Neither workload represents FIFO-16."
+Scheduling · 10,2 · Overlap work with reads,Mixed,15.48 → 17.27 (+11.6%),—,"Second workload, CSV or edit and CSV, 26.12 → 26.03 (−0.4%). Neither workload represents FIFO-16."
+Scheduling · 10,3 · Pair the coding tasks,Mixed,17.37 → 16.67 (−4.1%),—,"Second workload, CSV or edit and CSV, 26.18 → 26.52 (+1.3%). Neither workload represents FIFO-16."
+Scheduling · 10,4 · Pair streams 1 and 4,Mixed,17.46 → 16.75 (−4.1%),—,"Second workload, CSV or edit and CSV, 26.64 → 29.05 (+9.1%). Neither workload represents FIFO-16."
+Scheduling · 10,5 · Match by recent routes,Mixed,17.45 → 17.40 (−0.3%),—,"Second workload, CSV or edit and CSV, 26.62 → 29.34 (+10.2%). Neither workload represents FIFO-16."
+Scheduling · 10,6 · Reconsider pairs less often,Mixed,16.98 → 17.02 (+0.2%),—,"Second workload, CSV or edit and CSV, 29.35 → 29.49 (+0.5%). Neither workload represents FIFO-16."
+Scheduling · 10,7 · Submit reads immediately,Mixed,16.68 → 17.05 (+2.2%),—,"Second workload, CSV or edit and CSV, 31.94 → 31.99 (+0.1%). Neither workload represents FIFO-16."
+Scheduling · 10,8 · Process shared experts first,Mixed,16.92 → 17.12 (+1.2%),—,"Second workload, CSV or edit and CSV, 31.83 → 31.32 (−1.6%). Neither workload represents FIFO-16."
+Scheduling · 10,9 · Draft only on the second stream,Mixed,18.32 → 19.14 (+4.5%),—,"Second workload, CSV or edit and CSV, 27.22 → 22.43 (−17.6%). Neither workload represents FIFO-16."
+Scheduling · 10,10 · Draft on the last two streams,Mixed,14.88 → 16.44 (+10.5%),—,"Second workload, CSV or edit and CSV, 39.19 → 30.51 (−22.2%). Neither workload represents FIFO-16."
+Earlier tests,Reusing a conversation prefix,Latency,11.55 → 12.36,—,Repeated chat history reduced mean time to the first token from 5.54 s to 2.96 s. Unrelated Python prompts have less in common.
+Earlier tests,Two-position verification kernel,Lab only,—,—,Faster than two passes in 96 of 96 kernel trials. The 86.32 ms forecast case used future information. Draft acceptance still matters.
+Earlier tests,Predict bursts to change read order,Hold,—,—,59.37 vs 59.40 ms per token in the randomized comparison.
+Earlier tests,Packed SSD experts,Mixed,—,—,"At 3,072 MiB the whole-expert layout cut jobs 67% and measured disk traffic only 2%."
+Earlier tests,Eight-query CPU attention,Keep,—,—,27.9% lower mean attention time. Total profiled decode time fell 5.1% over 508 positions. Distinct from batching attention across answers.
+Earlier tests,Power and sustained frequency,Retest,20.66 → 12.34,—,In older identical launches speed recovered to 20.95 after a 90-second break. Record in-run conditions.
+Earlier tests,Prompt expert kernels and fusion,Keep,—,—,Earlier four-position kernels reduced median prompt expert time by 27%. The current runner enables expert fusion and fast attention.
+Other engines,llama.cpp with custom file mapping,External,23.29,7.98,"15/16 archived tests passed, 11/16 outputs matched. Different timing session and 975 visible output tokens."
+Other engines,Stock llama.cpp and Ollama,Stopped,—,—,Both loaders reached the application guard before finishing the 16 questions.
+Other engines,DynaLM HTTP,External,—,3.69 reported,"Different token counts and timing. 15/16 tests, 6/16 answer strings matched."

@@ -6,11 +6,11 @@
     <title>Labs | Alexandru DAN</title>
     <meta
       name="description"
-      content="Experimental projects by Alexandru Dan: TVL Orchestra, Suno Lab generative music experiments, Particles interactive WebGL gallery, and Treasure Hunt interactive quest experience."
+      content="Explore Alexandru Dan’s experiments in CPU-only AI inference, virtual orchestras, generative music, autonomous research and interactive WebGL."
     />
     <meta
       name="keywords"
-      content="Alexandru Dan labs, TVL Orchestra, Suno Lab, Particles WebGL, Treasure Hunt, generative AI, interactive experiences"
+      content="Alexandru Dan labs, Qwen CPU Lab, TVL Orchestra, Suno Lab, Particles WebGL, Treasure Hunt, generative AI, interactive experiences"
     />
     <meta name="author" content="Alexandru DAN" />
     <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
@@ -19,7 +19,7 @@
     <meta property="og:title" content="Labs | Alexandru DAN" />
     <meta
       property="og:description"
-      content="TVL Orchestra and hands-on experiments in generative music, interactive particle systems, and game-style web experiences."
+      content="Measure Qwen on a laptop CPU, listen to four virtual pianos and explore interactive experiments by Alexandru Dan."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://alexandrudan.com/labs.html" />
@@ -29,7 +29,7 @@
     <meta name="twitter:title" content="Labs | Alexandru DAN" />
     <meta
       name="twitter:description"
-      content="TVL Orchestra, Suno Lab, AutoResearch, Particles and Treasure Hunt explore music, AI and interactive experiences."
+      content="Qwen CPU Lab, TVL Orchestra, Suno Lab, AutoResearch, Particles and Treasure Hunt explore AI, music and interactive experiences."
     />
     <meta name="twitter:image" content="https://alexandrudan.com/og-image-1200x630.png" />
 
@@ -49,7 +49,7 @@
         "@id": "https://alexandrudan.com/labs.html#webpage",
         "url": "https://alexandrudan.com/labs.html",
         "name": "Labs | Alexandru DAN",
-        "description": "Experimental projects by Alexandru DAN: TVL Orchestra, Suno Lab generative music experiments, AutoResearch autonomous research workflows, Particles interactive WebGL gallery, and Treasure Hunt interactive quest experience.",
+        "description": "Experiments by Alexandru DAN in CPU inference, autonomous research, music and interactive graphics.",
         "isPartOf": {
           "@id": "https://alexandrudan.com/#website"
         },
@@ -59,7 +59,7 @@
         "breadcrumb": {
           "@id": "https://alexandrudan.com/labs.html#breadcrumb"
         },
-        "dateModified": "2026-08-07",
+        "dateModified": "2026-12-24",
         "inLanguage": "en"
       }
     </script>
@@ -95,6 +95,17 @@
             "position": 1,
             "item": {
               "@type": "CreativeWork",
+              "name": "Qwen CPU Lab",
+              "url": "https://alexandrudan.com/labs/qwen-cpu/",
+              "creator": { "@id": "https://alexandrudan.com/#person" },
+              "description": "A CPU-only benchmark of four concurrent Python answers on one Apple M4 with a 16 GB application limit."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "CreativeWork",
               "name": "TVL Orchestra",
               "url": "https://alexandrudan.com/labs/tvl-orchestra/",
               "creator": { "@id": "https://alexandrudan.com/#person" },
@@ -103,7 +114,7 @@
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "item": {
               "@type": "CreativeWork",
               "name": "Suno Lab",
@@ -114,7 +125,7 @@
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "item": {
               "@type": "CreativeWork",
               "name": "AutoResearch",
@@ -125,7 +136,7 @@
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "item": {
               "@type": "CreativeWork",
               "name": "Particles",
@@ -136,7 +147,7 @@
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "item": {
               "@type": "CreativeWork",
               "name": "Treasure Hunt",
@@ -162,7 +173,7 @@
             "name": "What are the Alexandru DAN Labs?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A space for experimental work in generative AI and interactive web: TVL Orchestra for virtual performances, Suno Lab for generative music, AutoResearch for autonomous research workflows, Particles for a GPU-computed WebGL gallery, and Treasure Hunt for an interactive quest experience."
+              "text": "These projects explore how AI runs on a laptop, how virtual instruments play together, and how software can support research, music, graphics and games."
             }
           },
           {
@@ -170,7 +181,7 @@
             "name": "Are the Labs projects live?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Each project links to a live site — TVL Orchestra, Suno Lab, AutoResearch, Particles, and Treasure Hunt are all publicly accessible."
+              "text": "Yes. Qwen CPU Lab, TVL Orchestra, Suno Lab, AutoResearch, Particles and Treasure Hunt are all open to the public."
             }
           },
           {
@@ -208,6 +219,7 @@
         </button>
 
         <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a href="#qwen-cpu">Qwen CPU</a>
           <a href="#orchestra">Orchestra</a>
           <a href="#suno-lab">Suno Lab</a>
           <a href="#auto-research">AutoResearch</a>
@@ -224,15 +236,43 @@
           <p class="eyebrow">Labs</p>
           <h1>Experiments at the edge of generative AI and interactive web.</h1>
           <p class="lead">
-            A dedicated space for exploratory work: generative music, GPU-driven particle systems, and interactive web experiences that double as practical learning environments.
+            See how a laptop answers four questions at once, hear a virtual piano ensemble, or explore generative music and interactive particle systems.
           </p>
           <ul class="chip-row" aria-label="Lab projects">
+            <li><a href="/labs/qwen-cpu/">Qwen CPU Lab</a></li>
             <li><a href="/labs/tvl-orchestra/">TVL Orchestra</a></li>
             <li>Suno Lab</li>
             <li>AutoResearch</li>
             <li>Particles</li>
             <li>Treasure Hunt</li>
           </ul>
+        </div>
+      </section>
+
+      <section class="section reveal" id="qwen-cpu">
+        <div class="section-head">
+          <p class="eyebrow">Local AI inference</p>
+          <h2>Qwen CPU Lab</h2>
+        </div>
+        <div class="project-showcase">
+          <article class="project-card project-card-hero">
+            <a href="/labs/qwen-cpu/"><figure class="project-shot">
+              <img src="/labs/qwen-cpu/poster.jpg" width="1600" height="900" alt="Four Python questions sharing one Qwen model on four CPU workers" />
+            </figure></a>
+            <h3>Can four slower answers finish sooner?</h3>
+            <p>One laptop, one model, no GPU. Watch how four replies share the work and compare the time it took to answer the same 16 Python questions.</p>
+            <div class="project-actions"><a href="/labs/qwen-cpu/">Explore Qwen CPU Lab →</a></div>
+          </article>
+          <article class="project-card">
+            <p class="project-kicker">Inside the benchmark</p>
+            <h3>Where the seconds went</h3>
+            <ul class="project-highlights">
+              <li>Compare one stream with four on an Apple M4 under a 16 GB application limit.</li>
+              <li>See why 36.96 tokens per second during generation became 14.60 with prompts included.</li>
+              <li>Inspect the runs that improved, the ones that slowed down and the ideas still awaiting a live test.</li>
+            </ul>
+            <div class="project-actions"><a href="/labs/qwen-cpu/#results">Compare the runs →</a> &nbsp; <a href="/labs/qwen-cpu/#log">Experiment log →</a></div>
+          </article>
         </div>
       </section>
 
@@ -566,11 +606,11 @@
         <div class="faq-list">
           <details class="faq-item">
             <summary>What are the Alexandru DAN Labs?</summary>
-            <p>A space for experimental work in generative AI and interactive web: TVL Orchestra for virtual performances, Suno Lab for generative music, AutoResearch for autonomous research workflows, Particles for a GPU-computed WebGL gallery, and Treasure Hunt for an interactive quest experience.</p>
+            <p>These projects explore how AI runs on a laptop, how virtual instruments play together, and how software can support research, music, graphics and games.</p>
           </details>
           <details class="faq-item">
             <summary>Are the Labs projects live?</summary>
-            <p>Yes. Each project links to a live site — TVL Orchestra, Suno Lab, AutoResearch, Particles, and Treasure Hunt are all publicly accessible.</p>
+            <p>Yes. Qwen CPU Lab, TVL Orchestra, Suno Lab, AutoResearch, Particles and Treasure Hunt are all open to the public.</p>
           </details>
           <details class="faq-item">
             <summary>How do the Labs relate to the workshops?</summary>

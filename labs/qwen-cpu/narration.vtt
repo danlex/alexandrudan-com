@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00.350 --> 00:03.980
+How can one laptop answer sixteen Python
+questions faster,
+
+00:03.980 --> 00:07.000
+even when each answer comes out more
+slowly?
+
+00:07.750 --> 00:11.450
+Watch the top row. Each token depends on
+the last.
+
+00:11.800 --> 00:16.500
+With four separate questions, one pass can
+advance all four answers.
+
+00:17.400 --> 00:21.800
+Look at the green column. All four
+questions picked expert sixty.
+
+00:22.100 --> 00:27.450
+We can load its weights once, then use them
+in four separate calculations.
+
+00:28.400 --> 00:33.100
+In our paired test, batching saved over
+eleven seconds of generation time.
+
+00:33.240 --> 00:36.200
+That's nearly thirty-seven percent more
+tokens per second.
+
+00:36.500 --> 00:38.150
+Every answer matched.
+
+00:38.900 --> 00:43.450
+Now watch question three. It finishes
+early, leaving a gap.
+
+00:43.750 --> 00:46.900
+In the lower chart, question five takes its
+place
+
+00:46.900 --> 00:49.050
+while the others are still in progress.
+
+00:49.900 --> 00:52.900
+We also share the work of choosing the next
+token.
+
+00:53.150 --> 00:58.000
+The processor reads each row once and
+scores all four replies separately.
+
+00:58.900 --> 01:03.750
+We then gave each stream two queues for
+reading weights from the same drive.
+
+01:04.100 --> 01:09.100
+We measured a four percent gain, though
+processor speeds varied between runs.
+
+01:09.900 --> 01:14.550
+See those orange blocks? That's time spent
+reading prompts, when generation pauses.
+
+01:15.450 --> 01:19.000
+That took forty-one seconds, more than half
+the total time.
+
+01:20.350 --> 01:21.900
+Our latest system generated
+
+01:21.900 --> 01:24.950
+nearly thirty-seven tokens per second
+across four streams.
+
+01:25.230 --> 01:29.520
+Each reply came out more slowly, but the
+whole queue finished sooner.

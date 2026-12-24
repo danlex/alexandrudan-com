@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qwen CPU Lab · Four answers, one model | Alexandru DAN</title>
+  <meta name="description" content="Can four answers finish sooner on one laptop? Watch a 90-second explanation and explore Qwen3 CPU benchmarks on an Apple M4 with a 16 GB application limit.">
+  <meta name="author" content="Alexandru DAN">
+  <link rel="canonical" href="https://alexandrudan.com/labs/qwen-cpu/">
+  <link rel="icon" href="/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Qwen CPU Lab · Four answers, one model">
+  <meta property="og:description" content="16 Python questions. Four streams. One Apple M4 CPU. Explore the measured gains, the pauses between tokens and the experiments that failed to repeat.">
+  <meta property="og:url" content="https://alexandrudan.com/labs/qwen-cpu/">
+  <meta property="og:image" content="https://alexandrudan.com/labs/qwen-cpu/poster.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="lab.css">
+  <script defer src="lab.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Qwen CPU Lab · Four answers, one model",
+    "author": {"@type": "Person", "@id": "https://alexandrudan.com/#person", "name": "Alexandru Dan"},
+    "datePublished": "2026-12-24",
+    "mainEntityOfPage": "https://alexandrudan.com/labs/qwen-cpu/",
+    "image": "https://alexandrudan.com/labs/qwen-cpu/poster.jpg",
+    "video": {
+      "@type": "VideoObject",
+      "name": "Four answers, one model",
+      "description": "How one CPU shares model weights and advances four independent answers, with timings from 16 Python questions.",
+      "thumbnailUrl": "https://alexandrudan.com/labs/qwen-cpu/poster.jpg",
+      "contentUrl": "https://alexandrudan.com/labs/qwen-cpu/four-answers.mp4",
+      "duration": "PT1M30S",
+      "uploadDate": "2026-12-24"
+    }
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to experiment</a>
+<header><nav aria-label="Lab">
+  <a class="brand" href="/"><img src="/favicon.svg" width="30" height="30" alt="">Alexandru DAN</a>
+  <a href="/labs.html#qwen-cpu">All labs</a>
+  <a href="#results">Results</a>
+  <a href="#log">Log</a>
+  <a href="#data">Data</a>
+</nav></header>
+<main id="main">
+  <div class="hero">
+    <div>
+      <p class="tag"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Qwen CPU Lab</p>
+      <h1>Four streams,<br><em>one CPU.</em></h1>
+      <p class="intro">How can a laptop finish 16 Python questions sooner when each answer comes out more slowly?</p>
+      <a class="cta" href="#results">Compare the runs ↓</a>
+    </div>
+    <figure id="film">
+      <video controls playsinline preload="none" poster="poster.jpg" width="1920" height="1080" aria-label="Four answers, one model. Narrated explanation of the experiment.">
+        <source src="four-answers.mp4" type="video/mp4">
+        <track kind="captions" src="narration.vtt" srclang="en" label="English">
+        <a href="four-answers.mp4">Watch the MP4</a>
+      </video>
+      <figcaption><span>01:30 &nbsp;·&nbsp; English narration &amp; captions</span><a href="four-answers.mp4" download>Download film ↓</a></figcaption>
+    </figure>
+  </div>
+  <div class="spec"><span>Apple M4 MacBook Air</span><span>Qwen3-30B-A3B · Q4_K_M</span><span>CPU only</span><span>16 GB application limit</span></div>
+
+  <section id="results">
+    <p class="tag">01 &nbsp; / &nbsp; Measured results</p>
+    <h2>How four replies share the work</h2>
+    <p>Each answer depends on its own previous token. Four unrelated questions already have four independent histories. The same CPU workers can load a set of weights once and use it to calculate several replies.</p>
+    <p>In the original paired comparison, batching cut generation from <strong>987 passes to 343</strong>. A pass took about twice as long but produced nearly three times as many tokens. The median speed of one reply fell from 24.19 to 8.88 tokens/s. All 16 answers together finished 26.19 seconds sooner.</p>
+    <div class="chart box">
+      <div class="choices" aria-label="Compare experiments" role="group">
+        <button data-pair="0" aria-pressed="true">One vs four</button>
+        <button data-pair="1" aria-pressed="false">Vocabulary</button>
+        <button data-pair="2" aria-pressed="false">Readers</button>
+        <button data-pair="3" aria-pressed="false">Cooled repeat</button>
+      </div>
+      <div class="metric">
+        <label for="metric">Combined rate</label>
+        <select id="metric"><option value="0">Generation only</option><option value="1">Including prompts</option></select>
+      </div>
+      <div aria-live="polite">
+        <div class="row"><span id="a">One stream</span><strong id="rateA">22.98 t/s</strong><div><i id="barA" style="width:57.46%"></i></div></div>
+        <div class="row"><span id="b">Four streams</span><strong id="rateB">31.44 t/s</strong><div><i id="barB" style="width:78.6%"></i></div></div>
+        <div class="detail"><strong id="effect">+36.80%</strong><span id="context">Same 16 questions and 10.5 GiB expert cache. Fixed groups of four produced exactly the same outputs as one stream.</span></div>
+      </div>
+    </div>
+    <p class="note">Compare each change with its own control. The original test used fixed groups. Later tests used a persistent 11 GiB expert cache and filled free slots in arrival order. In the vocabulary experiment, a worker scored the same output weights against four replies before moving to the next row.</p>
+    <noscript><p>Four-way vocabulary scoring raised generation from 34.79 to 36.20 tokens/s. The initial reader test went from 31.31 to 32.68, with one of two pairs faster. The cooled repeat went from 35.55 to 36.96 and both pairs improved. Download the data below for all experiments.</p></noscript>
+  </section>
+
+  <section id="time">
+    <p class="tag">02 &nbsp; / &nbsp; Time on the laptop</p>
+    <h2>Where did 67.67 seconds go?</h2>
+    <p>When question three finishes, question five takes its place. Preparing a fresh group of prompts interrupts the replies already in progress. That wait explains why the full queue ran at <strong>14.60 tokens/s</strong> even though generation reached <strong>36.96 tokens/s</strong>.</p>
+    <figure class="box time">
+      <figcaption>Mean of the two cooled runs with two read queues per stream</figcaption>
+      <div class="ribbon" role="img" aria-label="Four prompt periods totaling 41.35 seconds alternate with four periods of generation totaling 26.30 seconds.">
+        <i style="flex:11.787" title="Prompt processing, 11.79 s"></i><i style="flex:3.139" title="Generation, 3.14 s"></i>
+        <i style="flex:11.923" title="Refill, 11.92 s"></i><i style="flex:4.865" title="Generation, 4.87 s"></i>
+        <i style="flex:8.980" title="Refill, 8.98 s"></i><i style="flex:9.330" title="Generation, 9.33 s"></i>
+        <i style="flex:8.661" title="Refill, 8.66 s"></i><i style="flex:8.962" title="Generation, 8.96 s"></i>
+      </div>
+      <div class="legend"><span>Prompts <b>41.35 s</b></span><span>Generation <b>26.30 s</b></span><span>Other <b>0.02 s</b></span></div>
+    </figure>
+    <details><summary>How the two clocks work</summary>
+      <p>The first token of each answer comes from processing the prompt. Generation counts the next 972 tokens and includes time spent deciding when to stop. The full queue counts all 988 outputs from the first prompt pass until the last reply finishes. Both exclude startup, tokenization and quality checks.</p>
+      <p>Each rate pools the work and elapsed seconds across the four streams. In the cooled two-reader runs a typical reply advanced at 5.23 tokens/s, the median from first to last token including refill pauses. The clocks answer different questions.</p>
+    </details>
+  </section>
+
+  <section id="readers">
+    <p class="tag">03 &nbsp; / &nbsp; Repeatability</p>
+    <h2>Did we break 37 tokens/s?</h2>
+    <p><strong>Once.</strong> The control already allowed parallel reads. The candidate scheduled missing weights through two software queues per stream on the same SSD. Both used the same shared vocabulary scorer. Here are all four cooled runs in order.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>Run</th><th>Generation<br>tokens/s</th><th>With prompts<br>tokens/s</th><th>Performance<br>cores, GHz</th></tr></thead>
+      <tbody>
+        <tr><th>1A · Control</th><td>35.40</td><td>13.80</td><td>3.12</td></tr>
+        <tr><th>2B · Two queues</th><td>36.83</td><td>14.47</td><td>3.14</td></tr>
+        <tr><th>3B · Two queues</th><td class="high">37.10</td><td>14.74</td><td>3.22</td></tr>
+        <tr><th>4A · Control</th><td>35.69</td><td>14.57</td><td>3.24</td></tr>
+      </tbody>
+    </table></div>
+    <p>Generation improved by 4.02% in the first pair and 3.94% in the reverse pair. The pooled gain was <strong>3.98%</strong>. In the earlier study one pair lost 2.27%. The target requires both candidate runs to exceed 37.</p>
+    <details><summary>What changes when CPU conditions match?</summary>
+      <p>We compared the same generation positions at similar performance-core frequency and core placement, with matching recorded thermal states. The cooled test retained 484 of 554 paired positions, with a 0.68% gain. The other 70 accounted for about 1.77 of the 2.09 seconds saved over both queues.</p>
+      <p>That subset helps diagnose the result. It can also exclude effects of the software itself. The full timings remain the main result. Frequency estimates cover generation, and cooling time was outside the measured queue. A separate observer reported nominal thermal conditions while the launcher reported fair.</p>
+    </details>
+    <div class="hypothesis">
+      <p class="tag">Next experiment &nbsp; / &nbsp; Simulation only</p>
+      <h3>What if the reader policy changed after the first refill?</h3>
+      <p>Across both complete reader studies, the last generation interval accounted for 1.09 of the 1.17 seconds saved per queue on average. The completed pair in an interrupted study lost 13 milliseconds in that interval.</p>
+      <p>Combining the first interval of each cooled control with the remaining intervals of its paired candidate gives <strong>36.77 and 37.66 tokens/s</strong>, or 37.21 pooled. This calculation assumes no switching cost or change in heat, scheduling or cache state. The same calculation lost in the interrupted pair. A live test is still needed.</p>
+    </div>
+  </section>
+
+  <section id="log">
+    <p class="tag">04 &nbsp; / &nbsp; Research archive</p>
+    <h2>Explore the experiment log.</h2>
+    <p>83 entries cover comparisons, repeats, simulations and stopped attempts. Read each row within its own workload. The 100-question study and the earlier repetitive CSV tests used different workloads from the 16-question benchmark.</p>
+    <div class="filters" hidden>
+      <label>Search<input type="search" id="search" placeholder="Readers, attention, cache…"></label>
+      <label>Workload<select id="family"><option value="">All workloads</option></select></label>
+      <label>Decision<select id="decision"><option value="">All decisions</option></select></label>
+      <button id="reset">Reset</button>
+    </div>
+    <p id="count" class="note" role="status">The full log is available as a <a href="data/experiments.csv">CSV file</a>.</p>
+    <div id="entries"></div>
+    <button id="more" hidden>Show more</button>
+  </section>
+
+  <section id="data">
+    <p class="tag">05 &nbsp; / &nbsp; Method &amp; downloads</p>
+    <h2>Check the evidence.</h2>
+    <p>The main study used the first 16 adapted HumanEval questions in the original order, four CPU workers, greedy generation and a 97-token output cap. The engine retained all eight routed experts per layer. The 16 GB limit covered the application and launcher on a 24 GiB machine.</p>
+    <p>All 33 completed runs in the shared-graph restoration and reader studies matched the same token IDs, output text and stopping decisions. The reference passed <strong>14 of 16</strong> archived Python tests. Matching the reference preserves its errors too.</p>
+    <div class="files">
+      <a href="data/experiments.csv" download>83 log entries <span>CSV ↓</span></a>
+      <a href="data/runs.csv" download>33 measured runs <span>CSV ↓</span></a>
+      <a href="data/reader-windows.csv" download>Reader intervals <span>CSV ↓</span></a>
+      <a href="data/read-size.csv" download>Weight requests <span>CSV ↓</span></a>
+      <a href="data/switch-screen.csv" download>Switch estimates <span>CSV ↓</span></a>
+      <a href="data/simulated-designs.csv" download>100 simulated designs <span>CSV ↓</span></a>
+    </div>
+    <p class="note">Reader intervals show control time minus candidate time in seconds. Positive values indicate time saved. The design grid models different ways to split the four streams across computation graphs. The original <a href="https://github.com/danlex/qwen-m4-python-benchmark">100-question paper and protocol ↗</a> document the earlier fixed-group study.</p>
+  </section>
+</main>
+<footer><span>Alexandru DAN &nbsp; · &nbsp; 24 December 2026</span><a href="/labs.html#qwen-cpu">← All labs</a></footer>
+</body></html>
